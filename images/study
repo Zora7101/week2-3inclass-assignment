@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Doing Homework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>WORKING ON ASSIGNMENTS</h2>
+        <p>Focused study session to complete assignments and prepare for evaluations.</p>
+        
+        <div class="image-display">
+            <img src="homework.jpg" alt="Student doing homework">
+        </div>
+        
+        <div class="back-container">
+            <a href="library.html" class="btn">Back to Library</a>
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

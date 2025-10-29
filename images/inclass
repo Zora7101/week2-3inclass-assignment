@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Attending Class</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>ATTENDING LECTURE</h2>
+        <p>Participating in an interactive lecture with advanced educational technology.</p>
+        
+        <div class="image-display">
+            <img src="inclass1.png" alt="Students in class">
+        </div>
+        
+        <div class="back-container">
+            <a href="classroom.html" class="btn">Back to Academic Building</a>
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

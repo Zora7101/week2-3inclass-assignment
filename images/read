@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Reading</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>ENGAGED IN READING</h2>
+        <p>Exploring knowledge through our extensive digital and physical book collection.</p>
+        
+        <div class="image-display">
+            <img src="read1.jpg" alt="Student reading in library">
+        </div>
+        
+        <div class="back-container">
+            <a href="library.html" class="btn">Back to Library</a>
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

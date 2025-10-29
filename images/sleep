@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Sleeping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>RESTING & RECHARGING</h2>
+        <p>Quality sleep is essential for optimal academic performance and well-being.</p>
+        
+        <div class="image-display">
+            <img src="sleep2.png" alt="Student sleeping in dorm">
+        </div>
+        
+        <div class="back-container">
+            <a href="dorm.html" class="btn">Back to Dormitory</a>
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

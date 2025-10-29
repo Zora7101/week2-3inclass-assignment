@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Dormitory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>STUDENT DORMITORY</h2>
+        <p>Modern living spaces designed for rest, relaxation, and socializing with peers.</p>
+        
+        <div class="buttons-container">
+            <a href="sleep2.png" class="btn dorm-btn">
+                <span class="btn-text">Get Some Sleep</span>
+            </a>
+        </div>
+        
+        <div class="back-container">
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

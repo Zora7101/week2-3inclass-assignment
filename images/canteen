@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Academic Building</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>ACADEMIC BUILDING</h2>
+        <p>Equipped with cutting-edge technology, our classrooms offer immersive learning experiences.</p>
+        
+        <div class="buttons-container">
+            <a href="class.html" class="btn classroom-btn">
+                <span class="btn-text">Attend Lecture</span>
+            </a>
+        </div>
+        
+        <div class="back-container">
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>

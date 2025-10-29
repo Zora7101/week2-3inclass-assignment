@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech College - Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>TECH LIBRARY</h2>
+        <p>Our state-of-the-art library offers the perfect environment for focused study and research.</p>
+        
+        <div class="buttons-container">
+            <a href="study.html" class="btn library-btn">
+                <span class="btn-text">Read Books</span>
+            </a>
+            <a href="homework.html" class="btn library-btn">
+                <span class="btn-text">Do Homework</span>
+            </a>
+        </div>
+        
+        <div class="back-container">
+            <a href="index.html" class="btn">Return to Main Campus</a>
+        </div>
+    </div>
+</body>
+</html>
